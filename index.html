@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d32">
+  <meta name="description" content="Una pequeña historia de amistad, sueños y magia del bayou.">
+  <title>Nuestra historia de bayou</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas class="atmosphere" id="atmosphere" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Volver al inicio"><span aria-hidden="true">✦</span> Nuestra historia</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú <span aria-hidden="true">☰</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="#encuentro">El encuentro</a>
+      <a href="#cumpleanos">Celebrar</a>
+      <a href="#carta">Una sorpresa</a>
+      <a href="#recuerdos">Recuerdos</a>
+      <a href="#suenos">Sueños</a>
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">♫ <span>Música</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✧</span> Una pequeña historia mágica</p>
+        <h1>Donde los sueños<br>echan <em>raíces</em></h1>
+        <p class="hero-intro">Entre luces del bayou, noches de jazz y muchas risas, comenzó una amistad que merece su propio cuento.</p>
+        <a class="button button-gold" href="#encuentro">Descubre nuestra historia <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="moon"></span><span class="lily lily-one">✿</span><span class="lily lily-two">✿</span>
+        <span class="hero-frog">🐸</span><span class="hero-firefly firefly-one">✦</span><span class="hero-firefly firefly-two">✦</span>
+        <span class="hero-note">♪</span>
+      </div>
+      <a class="scroll-cue" href="#encuentro" aria-label="Desplázate para descubrir">desliza <span>↓</span></a>
+    </section>
+
+    <section class="section meeting-section" id="encuentro">
+      <div class="section-heading">
+        <p class="eyebrow">Un momento para guardar</p>
+        <h2>El día que nuestros caminos <em>se cruzaron</em></h2>
+        <p>Hay fechas que se quedan brillando para siempre.</p>
+      </div>
+      <div class="meeting-card">
+        <div class="portrait portrait-left">
+          <div class="photo-frame">
+            <img data-photo="you" alt="Tu foto">
+            <span class="photo-placeholder">Tu foto<br><small>añádela en script.js</small></span>
+          </div>
+          <span class="portrait-label">Quien prepara la sorpresa</span>
+        </div>
+        <div class="date-display">
+          <span class="date-sparkle" aria-hidden="true">✦</span>
+          <span class="date-label">Nuestro primer capítulo</span>
+          <strong id="meeting-date">15 de marzo de 2024</strong>
+          <div class="live-clock"><span class="live-dot"></span><span id="live-time">--:--:--</span> <small>hora local</small></div>
+          <div class="date-ornament" aria-hidden="true">❧ &nbsp; ✧ &nbsp; ❧</div>
+        </div>
+        <div class="portrait portrait-right">
+          <div class="photo-frame">
+            <img data-photo="friend" alt="Foto de tu amiga">
+            <span class="photo-placeholder">Su foto<br><small>añádela en script.js</small></span>
+          </div>
+          <span class="portrait-label">La princesa de esta historia</span>
+        </div>
+      </div>
+      <div class="day-counter">
+        <span class="counter-flower" aria-hidden="true">✿</span>
+        <p>Llevamos <strong id="days-together">—</strong> días escribiendo nuestra propia historia de cuento.</p>
+        <span class="counter-flower" aria-hidden="true">✿</span>
+      </div>
+    </section>
+
+    <section class="section birthday-section" id="cumpleanos">
+      <div class="birthday-copy">
+        <p class="eyebrow">Que suene el jazz</p>
+        <h2>Una celebración<br><em>hecha para ti</em></h2>
+        <p>Pide un deseo, disfruta el pastel y deja que el bayou se llene de alegría.</p>
+        <button class="button button-gold" id="cake-button" type="button">♪ <span>Comenzar la sorpresa</span></button>
+        <p class="audio-status" id="cake-status" aria-live="polite">La canción sonará cuando añadas el audio local.</p>
+      </div>
+      <div class="cake-stage" id="cake-stage" aria-label="Pastel de cumpleaños animado">
+        <div class="cake-glow"></div>
+        <div class="candles" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="cake-layer layer-top"></div>
+        <div class="cake-layer layer-middle"></div>
+        <div class="cake-layer layer-bottom"></div>
+        <div class="cake-plate"></div>
+        <p class="cake-message" id="cake-message" aria-live="polite">¡Feliz cumpleaños, mi princesa! <span>✦</span></p>
+      </div>
+      <audio id="birthday-audio" src="assets/cancion-de-cumpleanos.mp3" preload="none"></audio>
+    </section>
+
+    <section class="section letter-section" id="carta">
+      <div class="section-heading">
+        <p class="eyebrow">Un secreto del bayou</p>
+        <h2>¿Te atreves a besar <em>al sapito?</em></h2>
+        <p>Un pequeño toque y aparecerá algo que quería decirte.</p>
+      </div>
+      <button class="frog-button" id="frog-button" type="button" aria-label="Toca al sapito para descubrir tu carta">
+        <span class="frog-crown" aria-hidden="true">♛</span><span class="frog-face" aria-hidden="true">🐸</span>
+        <span class="frog-ripple"></span>
+      </button>
+      <p class="frog-hint">toca aquí para descubrir tu sorpresa <span aria-hidden="true">✧</span></p>
+      <dialog class="letter-dialog" id="letter-dialog" aria-labelledby="letter-title">
+        <button class="dialog-close" id="close-letter" type="button" aria-label="Cerrar carta">×</button>
+        <span class="letter-seal" aria-hidden="true">✦</span>
+        <p class="eyebrow">Una nota para ti</p>
+        <h2 id="letter-title">Querida amiga</h2>
+        <p class="letter-message" id="letter-message">Gracias por llenar mis días de risas, cariño y momentos que guardo como tesoros. Ojalá nunca te falten motivos para soñar en grande. ¡Te quiero mucho!</p>
+        <p class="letter-signoff">Con cariño, <span id="letter-sender">Tu persona favorita</span></p>
+        <button class="button button-dark" id="close-letter-bottom" type="button">Guardar en el corazón</button>
+      </dialog>
+    </section>
+
+    <section class="section gallery-section" id="recuerdos">
+      <div class="section-heading">
+        <p class="eyebrow">Nuestro álbum del bayou</p>
+        <h2>Nuestros momentos <em>favoritos</em></h2>
+        <p>Pequeños recuerdos que hacen grande nuestra historia.</p>
+      </div>
+      <div class="memory-grid">
+        <figure class="memory-card memory-tall"><div class="memory-photo"><img data-photo="memory1" alt="Un recuerdo juntas"><span class="photo-placeholder">Un día especial</span></div><figcaption>Un día especial <span>✦</span></figcaption></figure>
+        <figure class="memory-card"><div class="memory-photo"><img data-photo="memory2" alt="Un momento divertido"><span class="photo-placeholder">Muchas risas</span></div><figcaption>Muchas risas <span>✦</span></figcaption></figure>
+        <figure class="memory-card memory-offset"><div class="memory-photo"><img data-photo="memory3" alt="Una aventura compartida"><span class="photo-placeholder">Nuestra aventura</span></div><figcaption>Nuestra aventura <span>✦</span></figcaption></figure>
+        <figure class="memory-card"><div class="memory-photo"><img data-photo="memory4" alt="Un recuerdo para siempre"><span class="photo-placeholder">Para siempre</span></div><figcaption>Para siempre <span>✦</span></figcaption></figure>
+        <figure class="memory-card memory-wide"><div class="memory-photo"><img data-photo="memory5" alt="Un momento inolvidable"><span class="photo-placeholder">Un momento inolvidable</span></div><figcaption>Un momento inolvidable <span>✦</span></figcaption></figure>
+        <figure class="memory-card"><div class="memory-photo"><img data-photo="memory6" alt="Nuestra amistad"><span class="photo-placeholder">Tú y yo</span></div><figcaption>Tú y yo <span>✦</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section wishes-section" id="suenos">
+      <div class="section-heading">
+        <p class="eyebrow">Bajo el mismo cielo</p>
+        <h2>Nuestros sueños <em>juntos</em></h2>
+        <p>Promesas pequeñitas, sueños enormes.</p>
+      </div>
+      <div class="wishes-grid" id="wishes-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-star" aria-hidden="true">✧</span>
+    <p>Hecho con amor para ti, mi princesa</p>
+    <span class="signature" id="dedication-name">— Tu nombre</span>
+    <span class="footer-flourish" aria-hidden="true">❧ &nbsp; ✦ &nbsp; ❧</span>
+  </footer>
+  <audio id="background-audio" src="assets/musica-de-fondo.mp3" loop preload="none"></audio>
+</body>
+</html>
